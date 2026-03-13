@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.example.flight.grpc";
+
+service FlightService {
+
+  rpc getFlightById (FlightRequest) returns (FlightResponse);
+
+}
+
+message FlightRequest {
+  int64 id = 1;
+}
+
+message FlightResponse {
+  int64 id = 1;
+  string airline = 2;
+  string departure = 3;
+  string destination = 4;
+}

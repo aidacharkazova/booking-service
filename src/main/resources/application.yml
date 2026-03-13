@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+grpc:
+  client:
+    flight-service:
+      address: static://localhost:9090
+      negotiationType: plaintext
+
+spring:
+  application:
+    name: booking-service
